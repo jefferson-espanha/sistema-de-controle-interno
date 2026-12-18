@@ -35,7 +35,6 @@ SISTEMAS = [
     },
 ]
 
-
 def render_portal():
     ui.colors(primary='#1e3a8a')
 
