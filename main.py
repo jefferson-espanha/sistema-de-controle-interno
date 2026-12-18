@@ -1,6 +1,8 @@
 import os
 
-from nicegui import ui
+from nicegui import app, ui
+
+app.add_static_files('/static', '.')
 
 PORT = int(os.environ.get('PORT', 8080))
 
@@ -34,6 +36,7 @@ SISTEMAS = [
         'cor': '#7c3aed',
     },
 ]
+
 
 def render_portal():
     ui.colors(primary='#1e3a8a')
